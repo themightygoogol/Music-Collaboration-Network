@@ -1,0 +1,3761 @@
+{
+  "recording-offset": 1800,
+  "recordings": [
+    {
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Young Thug",
+            "type": "Person"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "0e1726d6-52cd-4700-8fa4-b2dd3329b568",
+      "first-release-date": "2014-08-15",
+      "title": "We On",
+      "disambiguation": "",
+      "video": false,
+      "length": 225000
+    },
+    {
+      "disambiguation": "",
+      "length": 223673,
+      "video": false,
+      "title": "Twitter Song",
+      "first-release-date": "2011-12-20",
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "country": "US",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          }
+        }
+      ],
+      "id": "0ff5f472-3344-477d-b518-7bde4f640402"
+    },
+    {
+      "first-release-date": "2021-12-14",
+      "id": "10fd1a56-9be1-402c-aa0c-184d450b9581",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Metro Boomin",
+            "id": "59db3d82-86ea-451f-881f-dffc8ec387c9",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "American record producer",
+            "name": "Metro Boomin"
+          },
+          "name": "Metro Boomin",
+          "joinphrase": " feat. "
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Travis Scott",
+          "artist": {
+            "sort-name": "Scott, Travis",
+            "type": "Person",
+            "id": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Travis Scott",
+            "disambiguation": "US rapper",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type": "Person",
+            "sort-name": "Young Thug"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "length": 200334,
+      "video": false,
+      "disambiguation": "",
+      "title": "Up To Something (ATILI REMIX)"
+    },
+    {
+      "title": "Up Up and Away",
+      "video": false,
+      "length": 240000,
+      "disambiguation": "",
+      "id": "111dcf73-1db4-4aea-868f-290c03b9828b",
+      "artist-credit": [
+        {
+          "joinphrase": ", ",
+          "name": "Rich Homie Quan",
+          "artist": {
+            "country": "US",
+            "disambiguation": "",
+            "name": "Rich Homie Quan",
+            "type": "Person",
+            "sort-name": "Rich Homie Quan",
+            "id": "d9547d08-4c2e-47fc-9451-b8e3f889716e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Birdman",
+          "artist": {
+            "name": "Birdman",
+            "disambiguation": "rapper Bryan Williams, aka Baby",
+            "sort-name": "Birdman",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "dcf5807c-ef1f-4291-b452-6824080ecac4",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "first-release-date": "2015-02-23"
+    },
+    {
+      "id": "13e79741-016b-4a36-bd7f-a07c823e4e11",
+      "artist-credit": [
+        {
+          "name": "Rich Homie Quan",
+          "joinphrase": " & ",
+          "artist": {
+            "country": "US",
+            "disambiguation": "",
+            "name": "Rich Homie Quan",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "d9547d08-4c2e-47fc-9451-b8e3f889716e",
+            "type": "Person",
+            "sort-name": "Rich Homie Quan"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          },
+          "name": "Young Thug",
+          "joinphrase": " feat. "
+        },
+        {
+          "artist": {
+            "country": null,
+            "disambiguation": "probably US(?) hiphop appears on \"No Label Vol. 2\" by Rich Homie Quan",
+            "name": "Lucci",
+            "id": "b90b3b3b-47ce-4ccf-84f3-efe64b926a77",
+            "type-id": null,
+            "type": null,
+            "sort-name": "Lucci"
+          },
+          "name": "Lucci",
+          "joinphrase": ""
+        }
+      ],
+      "first-release-date": "2015-08-11",
+      "title": "W.T.H",
+      "video": false,
+      "length": 244295,
+      "disambiguation": ""
+    },
+    {
+      "title": "Up (Chopped Not Slopped)",
+      "disambiguation": "",
+      "video": false,
+      "length": 292256,
+      "artist-credit": [
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          }
+        }
+      ],
+      "id": "1478c062-a6cc-4832-baf0-37ada769c6e8",
+      "first-release-date": "2016"
+    },
+    {
+      "title": "Udiggwhatimsayin",
+      "disambiguation": "",
+      "video": false,
+      "length": 188000,
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Young Thug",
+            "type": "Person"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "15409d14-5f74-4b92-8d7e-2d8785438a50",
+      "first-release-date": "2015-09-16"
+    },
+    {
+      "first-release-date": "2014-07-11",
+      "artist-credit": [
+        {
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": " feat. "
+        },
+        {
+          "artist": {
+            "name": "Wicced",
+            "disambiguation": "US rapper aka MPA Wicced",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "a834e6e6-3efa-4e9e-9271-6156e9158a0d",
+            "type": "Person",
+            "sort-name": "Wicced",
+            "country": "US"
+          },
+          "name": "MPA Wicced",
+          "joinphrase": ""
+        }
+      ],
+      "id": "19a7d831-a4e9-4363-89fe-1296f3589a2a",
+      "disambiguation": "",
+      "video": false,
+      "length": 241000,
+      "title": "Warrior"
+    },
+    {
+      "disambiguation": "clean",
+      "length": 214467,
+      "video": false,
+      "title": "Up",
+      "first-release-date": "2024-12-25",
+      "artist-credit": [
+        {
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "id": "1a1afd8a-7c0f-4f80-a73d-b462e2e51a25"
+    },
+    {
+      "first-release-date": "2020-02-28",
+      "id": "1ad30f05-f3c7-4031-9926-37f09d38b374",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+            "type": "Person",
+            "sort-name": "Lil Baby",
+            "name": "Lil Baby",
+            "disambiguation": ""
+          },
+          "name": "Lil Baby",
+          "joinphrase": " feat. "
+        },
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "country": "US"
+          }
+        }
+      ],
+      "length": 176539,
+      "video": false,
+      "disambiguation": "explicit",
+      "title": "We Should"
+    },
+    {
+      "artist-credit": [
+        {
+          "artist": {
+            "sort-name": "Young Scooter",
+            "type": "Person",
+            "id": "876eaf5b-e416-44a2-824e-52ec90580fdc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "US rapper Kenneth Bailey",
+            "name": "Young Scooter",
+            "country": "US"
+          },
+          "name": "Young Scooter",
+          "joinphrase": " feat. "
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "id": "1bd54d78-9829-4792-bed9-5c6a7bcb2087",
+      "first-release-date": "2015-11-27",
+      "title": "We Ready",
+      "disambiguation": "",
+      "video": false,
+      "length": 210000
+    },
+    {
+      "video": false,
+      "length": 163480,
+      "disambiguation": "explicit",
+      "title": "Verify",
+      "first-release-date": "2019-09-20",
+      "id": "1dc7d526-59c0-4345-85f4-888d46a5aa2a",
+      "artist-credit": [
+        {
+          "artist": {
+            "disambiguation": "",
+            "name": "Jacquees",
+            "type": "Person",
+            "sort-name": "Jacquees",
+            "id": "1def2cdc-a6ec-4972-8614-204e13301650",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "name": "Jacquees",
+          "joinphrase": " ft. "
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": " & ",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Gunna",
+          "artist": {
+            "sort-name": "Gunna",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "100b8734-f4f0-4536-9960-47f7c59d1b4c",
+            "disambiguation": "US rapper",
+            "name": "Gunna",
+            "country": "US"
+          }
+        }
+      ]
+    },
+    {
+      "video": false,
+      "length": 173139,
+      "disambiguation": "",
+      "title": "TYCOON$",
+      "first-release-date": "2025-10-17",
+      "id": "1de2b343-fc8a-46c8-90f6-3544b550c7b2",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "",
+            "name": "Ty Dolla $ign",
+            "type": "Person",
+            "sort-name": "Ty Dolla Sign",
+            "id": "7bd66c18-cb33-49aa-9279-140acedbdb49",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "joinphrase": " feat. ",
+          "name": "Ty Dolla $ign"
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": " & ",
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Lil Baby",
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Lil Baby",
+            "id": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Lil Baby",
+            "disambiguation": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "229d0eff-aaab-473d-9f0e-a32e488c93d3",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "59db3d82-86ea-451f-881f-dffc8ec387c9",
+            "sort-name": "Metro Boomin",
+            "type": "Person",
+            "disambiguation": "American record producer",
+            "name": "Metro Boomin"
+          },
+          "name": "Metro Boomin",
+          "joinphrase": " feat. "
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Travis Scott",
+          "artist": {
+            "country": "US",
+            "name": "Travis Scott",
+            "disambiguation": "US rapper",
+            "sort-name": "Scott, Travis",
+            "type": "Person",
+            "id": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "country": "US"
+          }
+        }
+      ],
+      "first-release-date": "2018-11-02",
+      "title": "Up to Something",
+      "video": false,
+      "length": 184360,
+      "disambiguation": "explicit"
+    },
+    {
+      "disambiguation": "explicit",
+      "video": false,
+      "length": 246916,
+      "title": "Unicorn Purp",
+      "first-release-date": "2019-01-18",
+      "artist-credit": [
+        {
+          "artist": {
+            "sort-name": "Future",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "48262e82-db9f-4a92-b650-dfef979b73ec",
+            "disambiguation": "US rapper Nayvadius Cash",
+            "name": "Future",
+            "country": "US"
+          },
+          "name": "Future",
+          "joinphrase": " feat. "
+        },
+        {
+          "artist": {
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": " & "
+        },
+        {
+          "artist": {
+            "name": "Gunna",
+            "disambiguation": "US rapper",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "100b8734-f4f0-4536-9960-47f7c59d1b4c",
+            "sort-name": "Gunna",
+            "type": "Person",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Gunna"
+        }
+      ],
+      "id": "231ddb7c-bc61-4419-84e1-67e3dc5b5b30"
+    },
+    {
+      "disambiguation": "explicit",
+      "length": 262469,
+      "video": false,
+      "title": "W Y O (What You On)",
+      "first-release-date": "2017-03-24",
+      "artist-credit": [
+        {
+          "artist": {
+            "disambiguation": "",
+            "name": "Mike WiLL Made‐It",
+            "type": "Person",
+            "sort-name": "Mike WiLL Made‐It",
+            "id": "5a2071aa-0787-49fb-931c-fa85ba86e681",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "joinphrase": " feat. ",
+          "name": "Mike WiLL Made‐It"
+        },
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "country": "US"
+          }
+        }
+      ],
+      "id": "23c72866-163f-47a3-bc03-3f4b89e496f1"
+    },
+    {
+      "first-release-date": "2024-12-25",
+      "artist-credit": [
+        {
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "25e9edf9-600f-4621-bb99-8f26d3f3e2ca",
+      "disambiguation": "clean",
+      "video": false,
+      "length": 228720,
+      "title": "Twerk It"
+    },
+    {
+      "first-release-date": "2021-09-03",
+      "artist-credit": [
+        {
+          "artist": {
+            "name": "Drake",
+            "disambiguation": "Canadian rapper",
+            "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Drake",
+            "country": "CA"
+          },
+          "joinphrase": " feat. ",
+          "name": "Drake"
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Future",
+          "artist": {
+            "type": "Person",
+            "sort-name": "Future",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "48262e82-db9f-4a92-b650-dfef979b73ec",
+            "name": "Future",
+            "disambiguation": "US rapper Nayvadius Cash",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "290331e0-1445-400b-97a9-e3030c66772e",
+      "disambiguation": "clean",
+      "video": false,
+      "length": 257605,
+      "title": "Way 2 Sexy"
+    },
+    {
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "US",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          }
+        },
+        {
+          "artist": {
+            "disambiguation": "US rapper aka MPA Wicced",
+            "name": "Wicced",
+            "id": "a834e6e6-3efa-4e9e-9271-6156e9158a0d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Wicced",
+            "type": "Person",
+            "country": "US"
+          },
+          "name": "MPA Wicced",
+          "joinphrase": ""
+        }
+      ],
+      "id": "29b8bd31-7b09-41b5-b839-5845ec7706c4",
+      "first-release-date": "2014-06-18",
+      "title": "Umm Hmm",
+      "disambiguation": "",
+      "video": false,
+      "length": 182000
+    },
+    {
+      "title": "Up Up and Away",
+      "disambiguation": "",
+      "length": 245000,
+      "video": false,
+      "artist-credit": [
+        {
+          "joinphrase": " feat. ",
+          "name": "Rich Gang",
+          "artist": {
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "id": "02339890-0761-44b8-88f6-90977faf9ee5",
+            "type": "Group",
+            "sort-name": "Rich Gang",
+            "disambiguation": "",
+            "name": "Rich Gang",
+            "country": "US"
+          }
+        },
+        {
+          "joinphrase": ", ",
+          "name": "Young Thug",
+          "artist": {
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          }
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Rich Homie Quan",
+          "artist": {
+            "country": "US",
+            "disambiguation": "",
+            "name": "Rich Homie Quan",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "d9547d08-4c2e-47fc-9451-b8e3f889716e",
+            "type": "Person",
+            "sort-name": "Rich Homie Quan"
+          }
+        },
+        {
+          "artist": {
+            "disambiguation": "rapper Bryan Williams, aka Baby",
+            "name": "Birdman",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "dcf5807c-ef1f-4291-b452-6824080ecac4",
+            "type": "Person",
+            "sort-name": "Birdman",
+            "country": "US"
+          },
+          "name": "Birdman",
+          "joinphrase": ""
+        }
+      ],
+      "id": "2a11adc6-5d8f-4358-b8e5-72988ee5c2c2",
+      "first-release-date": "2015-01-03"
+    },
+    {
+      "first-release-date": "2021-10-22",
+      "artist-credit": [
+        {
+          "artist": {
+            "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Drake",
+            "disambiguation": "Canadian rapper",
+            "name": "Drake",
+            "country": "CA"
+          },
+          "name": "Drake",
+          "joinphrase": " feat. "
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Future",
+          "artist": {
+            "type": "Person",
+            "sort-name": "Future",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "48262e82-db9f-4a92-b650-dfef979b73ec",
+            "disambiguation": "US rapper Nayvadius Cash",
+            "name": "Future",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "id": "2a44155f-89e4-4bcb-aefd-0010970e8ec2",
+      "disambiguation": "part of “Kayzo b2b Knife Party at EDC Las Vegas 2021: Bass Pod Stage” DJ‐mix",
+      "video": false,
+      "length": 147000,
+      "title": "Way 2 Sexy (Kayzo remix)"
+    },
+    {
+      "disambiguation": "",
+      "length": 318672,
+      "video": false,
+      "title": "Wanna Be Me (Chopped Not Slopped)",
+      "first-release-date": "2015",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "2da30693-6431-4d5c-b4b4-42d4001efc93"
+    },
+    {
+      "artist-credit": [
+        {
+          "name": "Lil Keed",
+          "joinphrase": " feat. ",
+          "artist": {
+            "disambiguation": "",
+            "name": "Lil Keed",
+            "type": "Person",
+            "sort-name": "Lil Keed",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "874367ae-8bb4-43eb-87f4-809f792ba66f",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "3c31191a-bf28-4cc9-9d64-c05d6da45dae",
+      "first-release-date": "2020-10-30",
+      "title": "Wanna See You",
+      "disambiguation": "",
+      "length": 246000,
+      "video": false
+    },
+    {
+      "disambiguation": "",
+      "length": 160533,
+      "video": false,
+      "title": "Walk Down",
+      "first-release-date": "2025-09-25",
+      "artist-credit": [
+        {
+          "joinphrase": " feat. ",
+          "name": "Young Thug",
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "",
+            "name": "21 Savage",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+            "sort-name": "21 Savage",
+            "type": "Person"
+          },
+          "name": "21 Savage",
+          "joinphrase": ""
+        }
+      ],
+      "id": "408972c1-ac2c-4031-aaa8-c37b64e14678"
+    },
+    {
+      "video": false,
+      "length": 155000,
+      "disambiguation": "explicit",
+      "title": "Went Thru It",
+      "first-release-date": "2023-06-22",
+      "id": "40b70f09-d62a-496b-a14c-c21126ec953b",
+      "artist-credit": [
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          }
+        }
+      ]
+    },
+    {
+      "length": 311000,
+      "video": false,
+      "disambiguation": "",
+      "title": "We Dem",
+      "first-release-date": "2015-07-21",
+      "id": "41dd286a-9c9a-43fb-a78b-086f81d6b39b",
+      "artist-credit": [
+        {
+          "joinphrase": " feat. ",
+          "name": "Rico Richie",
+          "artist": {
+            "type": null,
+            "sort-name": "Richie, Rico",
+            "id": "56c011db-2939-4ece-a913-0ac24c0ffad0",
+            "type-id": null,
+            "disambiguation": "",
+            "name": "Rico Richie",
+            "country": null
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ]
+    },
+    {
+      "title": "We Slide",
+      "video": false,
+      "length": 210000,
+      "disambiguation": "explicit",
+      "id": "427a156b-b452-4dac-9d8d-4d5a5d674bc5",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "",
+            "name": "Meek Mill",
+            "id": "31bcadcc-e1da-4cad-bec8-2f4f1d41b095",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Meek Mill"
+          },
+          "name": "Meek Mill",
+          "joinphrase": " feat. "
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "first-release-date": "2021-10-01"
+    },
+    {
+      "length": 175173,
+      "video": false,
+      "disambiguation": "",
+      "title": "Walked In",
+      "first-release-date": "2021-07-09",
+      "id": "451d29eb-ba92-48f0-88d0-749d8ebc6c12",
+      "artist-credit": [
+        {
+          "name": "Mariah the Scientist",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "US",
+            "id": "5fc55ebf-21bd-4eda-954c-dd250132331e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Mariah the Scientist",
+            "disambiguation": "",
+            "name": "Mariah the Scientist"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Young Thug",
+            "type": "Person"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ]
+    },
+    {
+      "id": "459de2fb-ff16-4a09-a5f4-a2192d45da47",
+      "artist-credit": [
+        {
+          "artist": {
+            "sort-name": "Lil Baby",
+            "type": "Person",
+            "id": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Lil Baby",
+            "country": "US"
+          },
+          "joinphrase": ", ",
+          "name": "Lil Baby"
+        },
+        {
+          "artist": {
+            "id": "c9cd225b-4883-428e-82c2-73e0b6282fb6",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Lil Durk",
+            "type": "Person",
+            "disambiguation": "Chicago rapper",
+            "name": "Lil Durk",
+            "country": "US"
+          },
+          "name": "Lil Durk",
+          "joinphrase": " & "
+        },
+        {
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "first-release-date": "2021-06-04",
+      "title": "Up the Side",
+      "video": false,
+      "length": 218417,
+      "disambiguation": "clean"
+    },
+    {
+      "artist-credit": [
+        {
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "462ef705-30e3-482b-894b-67b707eec38c",
+      "first-release-date": "2015-10-31",
+      "title": "Up",
+      "disambiguation": "explicit",
+      "length": 214467,
+      "video": false
+    },
+    {
+      "first-release-date": "2015-09-16",
+      "id": "46dcd09f-7a0d-42f1-a5b3-a815bf24dbb5",
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "country": "US"
+          }
+        }
+      ],
+      "video": false,
+      "length": 247000,
+      "disambiguation": "",
+      "title": "Wanna Be Me"
+    },
+    {
+      "video": false,
+      "length": 194000,
+      "disambiguation": "explicit",
+      "title": "Want Me Dead",
+      "first-release-date": "2023-06-22",
+      "id": "533b4c6f-6388-44d6-9498-1c010126966b",
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": " feat. ",
+          "artist": {
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "21 Savage",
+            "name": "21 Savage",
+            "disambiguation": ""
+          },
+          "joinphrase": "",
+          "name": "21 Savage"
+        }
+      ]
+    },
+    {
+      "length": 229000,
+      "video": false,
+      "disambiguation": "Dolby Atmos mix",
+      "title": "Twerk It",
+      "first-release-date": "2024-12-25",
+      "id": "535bf2da-8c85-4283-b39f-edab5a63bad1",
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug"
+          }
+        }
+      ]
+    },
+    {
+      "length": 155733,
+      "video": false,
+      "disambiguation": "clean",
+      "title": "Went Thru It",
+      "first-release-date": "2023-06-22",
+      "id": "5513251b-30f1-42ac-b7e8-53f62bfe23e3",
+      "artist-credit": [
+        {
+          "artist": {
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ]
+    },
+    {
+      "artist-credit": [
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "country": "US"
+          }
+        }
+      ],
+      "id": "55b5941c-35ce-4041-a7a1-40b1524d70e3",
+      "first-release-date": "2016-01-20",
+      "title": "Up",
+      "disambiguation": "",
+      "length": 214543,
+      "video": false
+    },
+    {
+      "id": "56de3559-d297-47d6-bd63-ae294401c194",
+      "artist-credit": [
+        {
+          "artist": {
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "first-release-date": "2023",
+      "title": "Went Thru It (Chopped Not Slopped)",
+      "length": 226348,
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "56f7ca6f-d843-46ea-a129-780e1aea2639",
+      "first-release-date": "2024-12-25",
+      "title": "Up",
+      "disambiguation": "Dolby Atmos mix",
+      "length": 214000,
+      "video": false
+    },
+    {
+      "first-release-date": "2015-05-27",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "name": "Young Thug",
+            "disambiguation": "US rapper"
+          },
+          "name": "Young Thug",
+          "joinphrase": " & "
+        },
+        {
+          "joinphrase": "",
+          "name": "Metro Boomin",
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "59db3d82-86ea-451f-881f-dffc8ec387c9",
+            "sort-name": "Metro Boomin",
+            "type": "Person",
+            "name": "Metro Boomin",
+            "disambiguation": "American record producer"
+          }
+        }
+      ],
+      "id": "59221c0a-b894-4f34-8a14-f8df3e6eb84f",
+      "disambiguation": "",
+      "length": 325000,
+      "video": false,
+      "title": "Warrior"
+    },
+    {
+      "first-release-date": "2026-04-17",
+      "artist-credit": [
+        {
+          "joinphrase": ", ",
+          "name": "Tezzus",
+          "artist": {
+            "disambiguation": "",
+            "name": "Tezzus",
+            "id": "1753124e-e4be-4dba-9741-5e50e4dc351f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Tezzus",
+            "country": null
+          }
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "sort-name": "diamond*",
+            "id": "fb52e98f-f68a-4eaa-918a-f42a5dad1329",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "American underground rap artist. Not Diamond D.",
+            "name": "diamond*",
+            "country": null
+          },
+          "name": "diamond*",
+          "joinphrase": " & "
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug"
+          }
+        }
+      ],
+      "id": "5b2c1dce-6da0-45fb-9e49-8e0a0bc45ae7",
+      "disambiguation": "",
+      "video": false,
+      "length": 222887,
+      "title": "UY SCUTI"
+    },
+    {
+      "first-release-date": "2026-08-28",
+      "artist-credit": [
+        {
+          "artist": {
+            "id": "f9788bf2-2317-4a9c-9649-6e168d2249e0",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "type": "Group",
+            "sort-name": "Young Stoner Life",
+            "disambiguation": "",
+            "name": "Young Stoner Life",
+            "country": "US"
+          },
+          "joinphrase": ", ",
+          "name": "Young Stoner Life"
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "name": "Young Thug",
+          "joinphrase": ", "
+        },
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Trippie Redd",
+            "id": "8032cf05-d916-4b2a-9c53-6e75d4a24bd8",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Redd, Trippie",
+            "type": "Person"
+          },
+          "name": "Trippie Redd",
+          "joinphrase": " & "
+        },
+        {
+          "artist": {
+            "country": null,
+            "disambiguation": "",
+            "name": "Papito El Franklins",
+            "id": "3cd60dfb-bcc1-49b2-836e-c0d4e64d7392",
+            "type-id": null,
+            "type": null,
+            "sort-name": "Franklins, Papito El"
+          },
+          "joinphrase": "",
+          "name": "Papito El Franklins"
+        }
+      ],
+      "id": "60e7ce4e-075e-46d4-b402-d64ca53baace",
+      "disambiguation": "",
+      "length": 117200,
+      "video": false,
+      "title": "We Dead"
+    },
+    {
+      "artist-credit": [
+        {
+          "name": "Young Stoner Life",
+          "joinphrase": ", ",
+          "artist": {
+            "disambiguation": "",
+            "name": "Young Stoner Life",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "id": "f9788bf2-2317-4a9c-9649-6e168d2249e0",
+            "sort-name": "Young Stoner Life",
+            "type": "Group",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          },
+          "joinphrase": ", ",
+          "name": "Young Thug"
+        },
+        {
+          "name": "Papito El Franklins",
+          "joinphrase": " & ",
+          "artist": {
+            "country": null,
+            "id": "3cd60dfb-bcc1-49b2-836e-c0d4e64d7392",
+            "type-id": null,
+            "sort-name": "Franklins, Papito El",
+            "type": null,
+            "disambiguation": "",
+            "name": "Papito El Franklins"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "Atlanta rapper",
+            "name": "Bslime",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "15550c23-10ce-42e0-961d-2a9c801ebd1f",
+            "sort-name": "Bslime",
+            "type": "Person"
+          },
+          "name": "Bslime",
+          "joinphrase": ""
+        }
+      ],
+      "id": "62140e48-e8f3-43b9-8f22-5200bf72baef",
+      "first-release-date": "2026-08-28",
+      "title": "Wait For It",
+      "disambiguation": "",
+      "video": false,
+      "length": 128000
+    },
+    {
+      "length": 245943,
+      "video": false,
+      "disambiguation": "",
+      "title": "Up Up and Away",
+      "first-release-date": "2015-08-11",
+      "id": "62fd8c2a-eb17-4906-8576-7d667f5dae92",
+      "artist-credit": [
+        {
+          "name": "Rich Homie Quan",
+          "joinphrase": " & ",
+          "artist": {
+            "country": "US",
+            "sort-name": "Rich Homie Quan",
+            "type": "Person",
+            "id": "d9547d08-4c2e-47fc-9451-b8e3f889716e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Rich Homie Quan",
+            "disambiguation": ""
+          }
+        },
+        {
+          "artist": {
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "country": "US"
+          },
+          "joinphrase": " feat. ",
+          "name": "Young Thug"
+        },
+        {
+          "artist": {
+            "disambiguation": "rapper Bryan Williams, aka Baby",
+            "name": "Birdman",
+            "type": "Person",
+            "sort-name": "Birdman",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "dcf5807c-ef1f-4291-b452-6824080ecac4",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Birdman"
+        }
+      ]
+    },
+    {
+      "title": "Walk Down",
+      "disambiguation": "",
+      "length": 160533,
+      "video": false,
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Young Thug",
+            "disambiguation": "US rapper"
+          },
+          "name": "Young Thug",
+          "joinphrase": " & "
+        },
+        {
+          "artist": {
+            "country": "US",
+            "sort-name": "21 Savage",
+            "type": "Person",
+            "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "21 Savage"
+          },
+          "name": "21 Savage",
+          "joinphrase": ""
+        }
+      ],
+      "id": "64148dc0-8108-46ae-80b9-775b227fa48d",
+      "first-release-date": "2025-09-26"
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "length": 225773,
+      "title": "Understood",
+      "first-release-date": "2017-10-03",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "name": "Lil Duke",
+            "disambiguation": "Atlanta rapper, aka Duke aka MPA Duke",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "6934e720-b6f6-4499-9a11-4377048a87be",
+            "type": "Person",
+            "sort-name": "Duke, Lil"
+          },
+          "joinphrase": " feat. ",
+          "name": "Duke"
+        },
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type": "Person",
+            "sort-name": "Young Thug"
+          },
+          "joinphrase": " & ",
+          "name": "Young Thug"
+        },
+        {
+          "joinphrase": "",
+          "name": "Gunna",
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Gunna",
+            "type": "Person",
+            "sort-name": "Gunna",
+            "id": "100b8734-f4f0-4536-9960-47f7c59d1b4c",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          }
+        }
+      ],
+      "id": "667edb94-3fe7-4378-a597-6e8c1068f1f1"
+    },
+    {
+      "first-release-date": "2021-10-01",
+      "artist-credit": [
+        {
+          "name": "Meek Mill",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Meek Mill",
+            "id": "31bcadcc-e1da-4cad-bec8-2f4f1d41b095",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "",
+            "name": "Meek Mill"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person"
+          }
+        }
+      ],
+      "id": "6997e462-5702-4ae1-8138-aaa831442357",
+      "disambiguation": "clean",
+      "length": 210989,
+      "video": false,
+      "title": "We Slide"
+    },
+    {
+      "first-release-date": "2011-06",
+      "artist-credit": [
+        {
+          "joinphrase": " feat. ",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          }
+        },
+        {
+          "artist": {
+            "name": "London Jae",
+            "disambiguation": "",
+            "type": "Person",
+            "sort-name": "London Jae",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "b6b69092-8032-4777-a7d7-48e299d4fa61",
+            "country": "US"
+          },
+          "name": "London Jae",
+          "joinphrase": ""
+        }
+      ],
+      "id": "6c4241f8-6c29-48c0-8afa-836924ca64de",
+      "disambiguation": "",
+      "length": 220000,
+      "video": false,
+      "title": "We Ballin'"
+    },
+    {
+      "first-release-date": "2016",
+      "id": "701aaed0-5e1f-43c8-934c-bd215a02a40a",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          },
+          "joinphrase": " feat. ",
+          "name": "Young Thug"
+        },
+        {
+          "artist": {
+            "disambiguation": "Atlanta rapper, aka Duke aka MPA Duke",
+            "name": "Lil Duke",
+            "sort-name": "Duke, Lil",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "6934e720-b6f6-4499-9a11-4377048a87be",
+            "country": "US"
+          },
+          "name": "Lil Duke",
+          "joinphrase": ""
+        }
+      ],
+      "video": false,
+      "length": 313652,
+      "disambiguation": "",
+      "title": "Webbie (Chopped Not Slopped)"
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "length": 223000,
+      "title": "We On [remix]",
+      "first-release-date": "2015-09-12",
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": " feat. ",
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "name": "Garci",
+            "disambiguation": "",
+            "sort-name": "Garci",
+            "type": null,
+            "id": "41f264c6-2b62-429f-88e5-f0978c610b89",
+            "type-id": null,
+            "country": null
+          },
+          "name": "Garci",
+          "joinphrase": ""
+        }
+      ],
+      "id": "71978370-cf54-48ac-ac20-0cad16474d49"
+    },
+    {
+      "artist-credit": [
+        {
+          "joinphrase": " & ",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          }
+        },
+        {
+          "joinphrase": " feat. ",
+          "name": "Young Stoner Life",
+          "artist": {
+            "type": "Group",
+            "sort-name": "Young Stoner Life",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "id": "f9788bf2-2317-4a9c-9649-6e168d2249e0",
+            "name": "Young Stoner Life",
+            "disambiguation": "",
+            "country": "US"
+          }
+        },
+        {
+          "name": "Karlae",
+          "joinphrase": " & ",
+          "artist": {
+            "sort-name": "Karlae",
+            "type": "Person",
+            "id": "6240a05c-147c-49cf-9344-d0034443af52",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "US rapper",
+            "name": "Karlae",
+            "country": "US"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Duke",
+          "artist": {
+            "country": "US",
+            "disambiguation": "Atlanta rapper, aka Duke aka MPA Duke",
+            "name": "Lil Duke",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "6934e720-b6f6-4499-9a11-4377048a87be",
+            "sort-name": "Duke, Lil",
+            "type": "Person"
+          }
+        }
+      ],
+      "id": "74db352c-be71-4fbd-99b3-ed7340469865",
+      "first-release-date": "2018-08-17",
+      "title": "U Ain’t Slime Enough",
+      "disambiguation": "",
+      "video": false,
+      "length": 254080
+    },
+    {
+      "video": false,
+      "length": 228000,
+      "disambiguation": "",
+      "title": "We Are",
+      "first-release-date": "2011-06",
+      "id": "7ccfaaf4-21b8-4754-a5a2-5ea022699845",
+      "artist-credit": [
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "country": "US"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7d3e10f6-2caf-4437-ba84-7e77fe90dc31",
+      "artist-credit": [
+        {
+          "joinphrase": ", ",
+          "name": "Lil Gotit",
+          "artist": {
+            "country": "US",
+            "sort-name": "Lil Gotit",
+            "type": "Person",
+            "id": "fcd285b1-ce9f-477f-a577-6933cde84210",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Lil Gotit",
+            "disambiguation": ""
+          }
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          },
+          "joinphrase": " & ",
+          "name": "Young Thug"
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Lil Keed",
+            "disambiguation": "",
+            "id": "874367ae-8bb4-43eb-87f4-809f792ba66f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Lil Keed"
+          },
+          "name": "Lil Keed",
+          "joinphrase": ""
+        }
+      ],
+      "first-release-date": "2024-06-28",
+      "title": "Twisting Our Fingers",
+      "length": 216125,
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "length": 275000,
+      "title": "WCW",
+      "first-release-date": "2016-04-22",
+      "artist-credit": [
+        {
+          "joinphrase": " feat. ",
+          "name": "Bankroll Mafia",
+          "artist": {
+            "country": "US",
+            "sort-name": "Bankroll Mafia",
+            "type": "Group",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "id": "f9cf6746-4b05-4aa4-b858-5bb9d26861d5",
+            "name": "Bankroll Mafia",
+            "disambiguation": ""
+          }
+        },
+        {
+          "joinphrase": ", ",
+          "name": "T.I.P.",
+          "artist": {
+            "country": "US",
+            "name": "T.I.",
+            "disambiguation": "Atlanta US rapper & producer Clifford Harris",
+            "type": "Person",
+            "sort-name": "T.I.",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "f7ba7fbe-c6bd-4ac0-bee9-c25c558d7d62"
+          }
+        },
+        {
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ", "
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Duke",
+          "artist": {
+            "country": "US",
+            "disambiguation": "Atlanta rapper, aka Duke aka MPA Duke",
+            "name": "Lil Duke",
+            "sort-name": "Duke, Lil",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "6934e720-b6f6-4499-9a11-4377048a87be"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Shad da God",
+          "artist": {
+            "country": null,
+            "disambiguation": "",
+            "name": "Shad da God",
+            "type": "Person",
+            "sort-name": "Shad da God",
+            "id": "904bfde2-7353-4a0b-8c0d-6224e8db123b",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        }
+      ],
+      "id": "7e60872d-5954-47aa-b223-69b4a3641018"
+    },
+    {
+      "title": "We Dem",
+      "disambiguation": "",
+      "length": 88000,
+      "video": false,
+      "artist-credit": [
+        {
+          "joinphrase": " feat. ",
+          "name": "Rico Richie",
+          "artist": {
+            "id": "56c011db-2939-4ece-a913-0ac24c0ffad0",
+            "type-id": null,
+            "type": null,
+            "sort-name": "Richie, Rico",
+            "disambiguation": "",
+            "name": "Rico Richie",
+            "country": null
+          }
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515"
+          }
+        }
+      ],
+      "id": "7eb49e82-78b4-41f6-b46a-6844927fbb53",
+      "first-release-date": "2015-07-30"
+    },
+    {
+      "disambiguation": "",
+      "length": 236000,
+      "video": false,
+      "title": "Virgin",
+      "first-release-date": "2014-02-28",
+      "artist-credit": [
+        {
+          "name": "Gucci Mane",
+          "joinphrase": ", ",
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "36494952-f434-45d8-a958-8b4acdbcf8a8",
+            "sort-name": "Gucci Mane",
+            "type": "Person",
+            "disambiguation": "US rapper",
+            "name": "Gucci Mane"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Dolph",
+            "type": "Person",
+            "sort-name": "Young Dolph",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3f334aae-57d4-4787-a048-beec335d47e0"
+          },
+          "joinphrase": " & ",
+          "name": "Young Dolph"
+        },
+        {
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "80ce9383-b1ec-4961-83a5-3e498e659084"
+    },
+    {
+      "title": "Tussin",
+      "length": 179519,
+      "video": false,
+      "disambiguation": "explicit",
+      "id": "82d6d189-16eb-48a7-bc52-78fe78f13807",
+      "artist-credit": [
+        {
+          "name": "NAV",
+          "joinphrase": " feat. ",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "418fe547-4bec-48fe-8df0-ed25e27f4570",
+            "type": "Person",
+            "sort-name": "NAV",
+            "name": "NAV",
+            "disambiguation": "Canadian rapper and record producer",
+            "country": "CA"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Young Thug",
+            "disambiguation": "US rapper"
+          }
+        }
+      ],
+      "first-release-date": "2019-03-22"
+    },
+    {
+      "disambiguation": "",
+      "length": 179000,
+      "video": false,
+      "title": "What a Time to Be a Slime",
+      "artist-credit": [
+        {
+          "name": "Drake",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "CA",
+            "sort-name": "Drake",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+            "disambiguation": "Canadian rapper",
+            "name": "Drake"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          }
+        }
+      ],
+      "id": "84abaa41-cdfc-44bf-8ceb-215cd126430a"
+    },
+    {
+      "id": "8820dcda-da0e-48c0-a299-4868276ea81e",
+      "artist-credit": [
+        {
+          "name": "Gucci Mane",
+          "joinphrase": " feat. ",
+          "artist": {
+            "name": "Gucci Mane",
+            "disambiguation": "US rapper",
+            "type": "Person",
+            "sort-name": "Gucci Mane",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "36494952-f434-45d8-a958-8b4acdbcf8a8",
+            "country": "US"
+          }
+        },
+        {
+          "name": "Young Dolph",
+          "joinphrase": " & ",
+          "artist": {
+            "country": "US",
+            "name": "Young Dolph",
+            "disambiguation": "US rapper",
+            "sort-name": "Young Dolph",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "3f334aae-57d4-4787-a048-beec335d47e0"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "first-release-date": "2015-12-11",
+      "title": "Virgin",
+      "video": false,
+      "length": 236000,
+      "disambiguation": ""
+    },
+    {
+      "first-release-date": "2015-10-16",
+      "id": "8a4e921e-128d-4267-895f-9c8d0ffe565c",
+      "artist-credit": [
+        {
+          "name": "Young Scooter",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper Kenneth Bailey",
+            "name": "Young Scooter",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "876eaf5b-e416-44a2-824e-52ec90580fdc",
+            "type": "Person",
+            "sort-name": "Young Scooter"
+          }
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "country": "US"
+          }
+        }
+      ],
+      "length": 182000,
+      "video": false,
+      "disambiguation": "",
+      "title": "We Ready"
+    },
+    {
+      "title": "We Ready",
+      "disambiguation": "",
+      "video": false,
+      "length": 210000,
+      "artist-credit": [
+        {
+          "artist": {
+            "disambiguation": "US rapper Kenneth Bailey",
+            "name": "Young Scooter",
+            "type": "Person",
+            "sort-name": "Young Scooter",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "876eaf5b-e416-44a2-824e-52ec90580fdc",
+            "country": "US"
+          },
+          "joinphrase": " feat. ",
+          "name": "Young Scooter"
+        },
+        {
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "8a6afe9c-394d-4d14-9d93-950fbc808572",
+      "first-release-date": "2015-11-06"
+    },
+    {
+      "title": "WE NEED ALL DA VIBES",
+      "video": false,
+      "length": 181000,
+      "disambiguation": "explicit",
+      "id": "8e98cb1b-208e-4d1d-bc79-55de285d4575",
+      "artist-credit": [
+        {
+          "artist": {
+            "disambiguation": "",
+            "name": "Playboi Carti",
+            "type": "Person",
+            "sort-name": "Playboi Carti",
+            "id": "2baf3276-ed6a-4349-8d2e-f4601e7b2167",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "name": "Playboi Carti",
+          "joinphrase": ", "
+        },
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Young Thug",
+            "type": "Person"
+          },
+          "name": "Young Thug",
+          "joinphrase": " & "
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Ty Dolla $ign",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "7bd66c18-cb33-49aa-9279-140acedbdb49",
+            "type": "Person",
+            "sort-name": "Ty Dolla Sign"
+          },
+          "joinphrase": "",
+          "name": "Ty Dolla $ign"
+        }
+      ],
+      "first-release-date": "2025-03-14"
+    },
+    {
+      "title": "Twerk It",
+      "disambiguation": "explicit",
+      "length": 228720,
+      "video": false,
+      "artist-credit": [
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Young Thug",
+            "disambiguation": "US rapper"
+          }
+        }
+      ],
+      "id": "90d3d523-d8f7-4a6e-add1-4e39a38034c5",
+      "first-release-date": "2015-10-31"
+    },
+    {
+      "first-release-date": "2026-08-28",
+      "id": "919d6155-c3f4-4401-8f70-2568af0641de",
+      "artist-credit": [
+        {
+          "name": "Young Stoner Life",
+          "joinphrase": ", ",
+          "artist": {
+            "country": "US",
+            "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+            "id": "f9788bf2-2317-4a9c-9649-6e168d2249e0",
+            "sort-name": "Young Stoner Life",
+            "type": "Group",
+            "disambiguation": "",
+            "name": "Young Stoner Life"
+          }
+        },
+        {
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "country": "US"
+          },
+          "joinphrase": ", ",
+          "name": "Young Thug"
+        },
+        {
+          "name": "Biggs money",
+          "joinphrase": " & ",
+          "artist": {
+            "country": null,
+            "name": "Biggs money",
+            "disambiguation": "",
+            "sort-name": "money, Biggs",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "614557e7-6b64-4736-b11a-9649c01960d9"
+          }
+        },
+        {
+          "name": "Lil Unky",
+          "joinphrase": "",
+          "artist": {
+            "sort-name": "Lil Unky",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "0dde1a9a-fddc-4a13-a90d-c9b3b63880e3",
+            "disambiguation": "Atlanta rapper",
+            "name": "Lil Unky",
+            "country": "US"
+          }
+        }
+      ],
+      "video": false,
+      "length": 249667,
+      "disambiguation": "",
+      "title": "Weird"
+    },
+    {
+      "length": 225000,
+      "video": false,
+      "disambiguation": "",
+      "title": "We On",
+      "first-release-date": "2014-07-15",
+      "id": "93373eaf-b4ff-443a-b421-acb9fb1f3b8a",
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Garci",
+          "artist": {
+            "country": null,
+            "type": null,
+            "sort-name": "Garci",
+            "id": "41f264c6-2b62-429f-88e5-f0978c610b89",
+            "type-id": null,
+            "disambiguation": "",
+            "name": "Garci"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Want Some More",
+      "video": false,
+      "length": 202000,
+      "disambiguation": "",
+      "id": "946aa32e-9e9b-47eb-81ab-12819d2d1381",
+      "artist-credit": [
+        {
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "first-release-date": "2014-07-15"
+    },
+    {
+      "title": "Twerk It",
+      "video": false,
+      "length": 228780,
+      "disambiguation": "",
+      "id": "98bed974-2cf8-48f0-a242-dab5562bdbd7",
+      "artist-credit": [
+        {
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "first-release-date": "2016-01-20"
+    },
+    {
+      "title": "We Should",
+      "video": false,
+      "length": 176540,
+      "disambiguation": "clean",
+      "id": "994c5203-d0ae-4e0a-b3b0-3dc9804b8afd",
+      "artist-credit": [
+        {
+          "name": "Lil Baby",
+          "joinphrase": " & ",
+          "artist": {
+            "country": "US",
+            "id": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Lil Baby",
+            "disambiguation": "",
+            "name": "Lil Baby"
+          }
+        },
+        {
+          "artist": {
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "first-release-date": "2020-02-28"
+    },
+    {
+      "artist-credit": [
+        {
+          "name": "Meek Mill",
+          "joinphrase": " feat. ",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "31bcadcc-e1da-4cad-bec8-2f4f1d41b095",
+            "sort-name": "Meek Mill",
+            "type": "Person",
+            "name": "Meek Mill",
+            "disambiguation": "",
+            "country": "US"
+          }
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "country": "US"
+          }
+        }
+      ],
+      "id": "9ad41ba0-b1d0-4887-be81-45d808912701",
+      "first-release-date": "2017-07-21",
+      "title": "We Ball",
+      "disambiguation": "",
+      "length": 227000,
+      "video": false
+    },
+    {
+      "artist-credit": [
+        {
+          "name": "Cordae",
+          "joinphrase": " feat. ",
+          "artist": {
+            "name": "Cordae",
+            "disambiguation": "fka YBN Cordae",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "994a4bd6-584e-40c8-a8d7-5fdc3b6db8b2",
+            "sort-name": "Cordae",
+            "type": "Person",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type": "Person",
+            "sort-name": "Young Thug"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "a181a10d-7778-41db-8e66-b237fa4fe852",
+      "first-release-date": "2021-04-22",
+      "title": "Wassup",
+      "disambiguation": "explicit",
+      "video": false,
+      "length": 164000
+    },
+    {
+      "title": "Unicorn Purp",
+      "disambiguation": "clean",
+      "length": 246915,
+      "video": false,
+      "artist-credit": [
+        {
+          "name": "Future",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "US",
+            "name": "Future",
+            "disambiguation": "US rapper Nayvadius Cash",
+            "sort-name": "Future",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "48262e82-db9f-4a92-b650-dfef979b73ec"
+          }
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": " & ",
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "sort-name": "Gunna",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "100b8734-f4f0-4536-9960-47f7c59d1b4c",
+            "disambiguation": "US rapper",
+            "name": "Gunna"
+          },
+          "joinphrase": "",
+          "name": "Gunna"
+        }
+      ],
+      "id": "a1b49b49-6f94-4dc6-8ab7-0da8e3c62f23",
+      "first-release-date": "2019-01-18"
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "length": 218333,
+      "title": "Whaddup Jesus",
+      "first-release-date": "2025-09-26",
+      "artist-credit": [
+        {
+          "joinphrase": " & ",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "id": "93cc3f11-751a-48d4-aaaf-ebad6cd0526d",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "YFN Lucci",
+            "disambiguation": "",
+            "name": "YFN Lucci"
+          },
+          "joinphrase": "",
+          "name": "YFN Lucci"
+        }
+      ],
+      "id": "a31ccf67-ca12-4a86-a621-5a4e53a2e839"
+    },
+    {
+      "video": false,
+      "length": 235000,
+      "disambiguation": "",
+      "title": "Webbie",
+      "first-release-date": "2016-08-26",
+      "id": "a360d8c9-6635-4d2a-86ef-fa4a96634a70",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          },
+          "name": "Young Thug",
+          "joinphrase": " feat. "
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Lil Duke",
+            "disambiguation": "Atlanta rapper, aka Duke aka MPA Duke",
+            "sort-name": "Duke, Lil",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "6934e720-b6f6-4499-9a11-4377048a87be"
+          },
+          "joinphrase": "",
+          "name": "Duke"
+        }
+      ]
+    },
+    {
+      "title": "Uncle M",
+      "video": false,
+      "length": 140000,
+      "disambiguation": "clean",
+      "id": "a445a1e4-6c79-451c-9a0f-5bb90181275d",
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515"
+          }
+        }
+      ],
+      "first-release-date": "2023-06-22"
+    },
+    {
+      "id": "a5151a84-d9b5-4017-8e28-bc8edd17d428",
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "country": "US"
+          }
+        }
+      ],
+      "first-release-date": "2023",
+      "title": "Uncle M (Chopped Not Slopped)",
+      "video": false,
+      "length": 177748,
+      "disambiguation": ""
+    },
+    {
+      "first-release-date": "2015-12-26",
+      "id": "a9b9774c-6748-4238-8126-3f2efe8a9028",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Young Thug",
+            "disambiguation": "US rapper"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "video": false,
+      "length": 224000,
+      "disambiguation": "",
+      "title": "Twerk It"
+    },
+    {
+      "title": "Warrior",
+      "disambiguation": "",
+      "video": false,
+      "length": null,
+      "artist-credit": [
+        {
+          "artist": {
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "id": "aa9ececf-44e0-48fd-9207-d17f72329d56",
+      "first-release-date": "2014-12-11"
+    },
+    {
+      "first-release-date": "2015-02-23",
+      "artist-credit": [
+        {
+          "name": "Rich Homie Quan",
+          "joinphrase": ", ",
+          "artist": {
+            "country": "US",
+            "disambiguation": "",
+            "name": "Rich Homie Quan",
+            "sort-name": "Rich Homie Quan",
+            "type": "Person",
+            "id": "d9547d08-4c2e-47fc-9451-b8e3f889716e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Birdman",
+          "artist": {
+            "name": "Birdman",
+            "disambiguation": "rapper Bryan Williams, aka Baby",
+            "type": "Person",
+            "sort-name": "Birdman",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "dcf5807c-ef1f-4291-b452-6824080ecac4",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "id": "abb37e4a-2984-48be-97a8-58e6e3888197",
+      "disambiguation": "",
+      "length": 243000,
+      "video": false,
+      "title": "Water"
+    },
+    {
+      "disambiguation": "clean",
+      "length": 179519,
+      "video": false,
+      "title": "Tussin",
+      "first-release-date": "2019-04-19",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "CA",
+            "name": "NAV",
+            "disambiguation": "Canadian rapper and record producer",
+            "type": "Person",
+            "sort-name": "NAV",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "418fe547-4bec-48fe-8df0-ed25e27f4570"
+          },
+          "joinphrase": " feat. ",
+          "name": "NAV"
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "country": "US",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "name": "Young Thug",
+            "disambiguation": "US rapper"
+          }
+        }
+      ],
+      "id": "af234819-2dfc-44c2-a443-e1fefee8396f"
+    },
+    {
+      "id": "af987d44-496a-4da6-bb6c-70098820d852",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "first-release-date": "2015",
+      "title": "Udiggwhatimsayin (Chopped Not Slopped)",
+      "length": 232972,
+      "video": false,
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "length": 214000,
+      "video": false,
+      "title": "We Ready",
+      "first-release-date": "2015-10-17",
+      "artist-credit": [
+        {
+          "joinphrase": " feat. ",
+          "name": "Young Thug",
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          }
+        },
+        {
+          "artist": {
+            "id": "876eaf5b-e416-44a2-824e-52ec90580fdc",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "sort-name": "Young Scooter",
+            "type": "Person",
+            "name": "Young Scooter",
+            "disambiguation": "US rapper Kenneth Bailey",
+            "country": "US"
+          },
+          "name": "Young Scooter",
+          "joinphrase": ""
+        }
+      ],
+      "id": "b02e32d5-9c23-46cc-9245-05577d7d5843"
+    },
+    {
+      "id": "b1d5d8e5-7efb-4a68-bc3a-5e30ca14e0c5",
+      "artist-credit": [
+        {
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "joinphrase": " feat. ",
+          "name": "Young Thug"
+        },
+        {
+          "joinphrase": "",
+          "name": "21 Savage",
+          "artist": {
+            "name": "21 Savage",
+            "disambiguation": "",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+            "type": "Person",
+            "sort-name": "21 Savage",
+            "country": "US"
+          }
+        }
+      ],
+      "first-release-date": "2023-06-22",
+      "title": "Want Me Dead",
+      "video": false,
+      "length": 194706,
+      "disambiguation": "clean"
+    },
+    {
+      "first-release-date": "2011-10-06",
+      "artist-credit": [
+        {
+          "name": "Starlito",
+          "joinphrase": " & ",
+          "artist": {
+            "country": "US",
+            "sort-name": "Starlito",
+            "type": "Person",
+            "id": "89e1d59f-4e8b-43e6-b1fd-aca7491c5520",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Starlito",
+            "disambiguation": "US rapper; formerly All $tar Cashville Prince"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "id": "b69e532b-72c7-4380-b5d9-e682d4df3f70",
+      "disambiguation": "",
+      "length": 185000,
+      "video": false,
+      "title": "Wake Up [Prod. Drumma Boy]"
+    },
+    {
+      "first-release-date": "2021-11-26",
+      "id": "b86e963a-47d1-45dd-a424-76d7b53d65aa",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "CA",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+            "sort-name": "Drake",
+            "type": "Person",
+            "name": "Drake",
+            "disambiguation": "Canadian rapper"
+          },
+          "name": "Drake",
+          "joinphrase": " feat. "
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Future",
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper Nayvadius Cash",
+            "name": "Future",
+            "sort-name": "Future",
+            "type": "Person",
+            "id": "48262e82-db9f-4a92-b650-dfef979b73ec",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          }
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "country": "US",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          }
+        }
+      ],
+      "length": 158260,
+      "video": false,
+      "disambiguation": "",
+      "title": "Way 2 Sexy (Mixed)"
+    },
+    {
+      "video": false,
+      "length": 164633,
+      "disambiguation": "",
+      "title": "Wassup",
+      "first-release-date": "2021-04-22",
+      "id": "b930af04-2a7d-4f34-813f-4d386b0cfe92",
+      "artist-credit": [
+        {
+          "name": "Cordae",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Cordae",
+            "id": "994a4bd6-584e-40c8-a8d7-5fdc3b6db8b2",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Cordae",
+            "disambiguation": "fka YBN Cordae"
+          }
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "country": "US",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "name": "Young Thug",
+            "disambiguation": "US rapper"
+          }
+        }
+      ]
+    },
+    {
+      "length": 337000,
+      "video": false,
+      "disambiguation": "",
+      "title": "Warrior",
+      "first-release-date": "2015-01-31",
+      "id": "c119516f-d236-4f25-b92c-e87dd629e1bb",
+      "artist-credit": [
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug"
+          }
+        }
+      ]
+    },
+    {
+      "first-release-date": "2021-06-04",
+      "id": "c2ceed7c-32c7-4145-b7de-b6e6adf3a511",
+      "artist-credit": [
+        {
+          "name": "Lil Baby",
+          "joinphrase": ", ",
+          "artist": {
+            "country": "US",
+            "disambiguation": "",
+            "name": "Lil Baby",
+            "id": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Lil Baby"
+          }
+        },
+        {
+          "name": "Lil Durk",
+          "joinphrase": " & ",
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Lil Durk",
+            "id": "c9cd225b-4883-428e-82c2-73e0b6282fb6",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Lil Durk",
+            "disambiguation": "Chicago rapper"
+          }
+        },
+        {
+          "artist": {
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "video": false,
+      "length": 218000,
+      "disambiguation": "explicit",
+      "title": "Up the Side"
+    },
+    {
+      "title": "W Y O (What You On)",
+      "video": false,
+      "length": 262469,
+      "disambiguation": "clean",
+      "id": "c7d28568-4e76-4359-8356-97359a3b06e4",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Mike WiLL Made‐It",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "5a2071aa-0787-49fb-931c-fa85ba86e681",
+            "disambiguation": "",
+            "name": "Mike WiLL Made‐It"
+          },
+          "name": "Mike WiLL Made‐It",
+          "joinphrase": " feat. "
+        },
+        {
+          "artist": {
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "first-release-date": "2017-03-24"
+    },
+    {
+      "title": "Twerk It (Chopped Not Slopped)",
+      "video": false,
+      "length": 256051,
+      "disambiguation": "",
+      "id": "cce7032f-9f35-40a3-933c-bce10e11c321",
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "country": "US",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Young Thug",
+            "disambiguation": "US rapper"
+          }
+        }
+      ],
+      "first-release-date": "2016"
+    },
+    {
+      "video": false,
+      "length": 257604,
+      "disambiguation": "explicit",
+      "title": "Way 2 Sexy",
+      "first-release-date": "2021-09-03",
+      "id": "d298cd51-fd1e-4799-b827-e09699b76264",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "CA",
+            "disambiguation": "Canadian rapper",
+            "name": "Drake",
+            "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Drake"
+          },
+          "name": "Drake",
+          "joinphrase": " feat. "
+        },
+        {
+          "name": "Future",
+          "joinphrase": " & ",
+          "artist": {
+            "id": "48262e82-db9f-4a92-b650-dfef979b73ec",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Future",
+            "name": "Future",
+            "disambiguation": "US rapper Nayvadius Cash",
+            "country": "US"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          }
+        }
+      ]
+    },
+    {
+      "first-release-date": "2018-04-13",
+      "artist-credit": [
+        {
+          "name": "Young Thug",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "US",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "name": "Young Thug",
+            "disambiguation": "US rapper"
+          }
+        },
+        {
+          "name": "Lil Uzi Vert",
+          "joinphrase": "",
+          "artist": {
+            "name": "Lil Uzi Vert",
+            "disambiguation": "",
+            "sort-name": "Lil Uzi Vert",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "8837b875-3689-4646-b3fd-d8b53815c7a8",
+            "country": "US"
+          }
+        }
+      ],
+      "id": "d625bfd6-334c-4594-9c37-47ef4dc69657",
+      "disambiguation": "",
+      "length": 296000,
+      "video": false,
+      "title": "Up"
+    },
+    {
+      "length": null,
+      "video": false,
+      "disambiguation": "",
+      "title": "Up Up And Away",
+      "first-release-date": "2014-12-11",
+      "id": "d808ba6e-1920-4fdb-86ce-6043a31d502c",
+      "artist-credit": [
+        {
+          "joinphrase": ", ",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515"
+          }
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Rich Homie Quan",
+          "artist": {
+            "country": "US",
+            "id": "d9547d08-4c2e-47fc-9451-b8e3f889716e",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Rich Homie Quan",
+            "name": "Rich Homie Quan",
+            "disambiguation": ""
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "sort-name": "Birdman",
+            "type": "Person",
+            "id": "dcf5807c-ef1f-4291-b452-6824080ecac4",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "name": "Birdman",
+            "disambiguation": "rapper Bryan Williams, aka Baby"
+          },
+          "joinphrase": "",
+          "name": "Birdman"
+        }
+      ]
+    },
+    {
+      "disambiguation": "explicit",
+      "video": false,
+      "length": 140000,
+      "title": "Uncle M",
+      "first-release-date": "2023-06-22",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "d84a3331-e4ba-4e67-96cf-73d49566067b"
+    },
+    {
+      "artist-credit": [
+        {
+          "name": "Metro Boomin",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Metro Boomin",
+            "id": "59db3d82-86ea-451f-881f-dffc8ec387c9",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "American record producer",
+            "name": "Metro Boomin"
+          }
+        },
+        {
+          "name": "Travis Scott",
+          "joinphrase": " & ",
+          "artist": {
+            "name": "Travis Scott",
+            "disambiguation": "US rapper",
+            "id": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Scott, Travis",
+            "country": "US"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person"
+          }
+        }
+      ],
+      "id": "ddad1acb-f266-4e28-8337-f03e949097a2",
+      "first-release-date": "2018-11-06",
+      "title": "Up to Something",
+      "disambiguation": "clean",
+      "video": false,
+      "length": 184355
+    },
+    {
+      "first-release-date": "2018-07-13",
+      "id": "e312acc2-16ee-465b-b556-4c310531c663",
+      "artist-credit": [
+        {
+          "name": "Nipsey Hussle",
+          "joinphrase": " & ",
+          "artist": {
+            "disambiguation": "",
+            "name": "Nipsey Hussle",
+            "sort-name": "Nipsey Hussle",
+            "type": "Person",
+            "id": "410bbb19-8309-4a0b-9f87-3d65bde4a826",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "country": "US"
+          }
+        },
+        {
+          "name": "YG",
+          "joinphrase": " ft ",
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "6b1cf581-17a9-42c3-927b-d1e2797b1695",
+            "type": "Person",
+            "sort-name": "YG",
+            "name": "YG",
+            "disambiguation": "US rapper"
+          }
+        },
+        {
+          "joinphrase": "",
+          "name": "Young Thug",
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515"
+          }
+        }
+      ],
+      "video": false,
+      "length": 296000,
+      "disambiguation": "",
+      "title": "Tyh"
+    },
+    {
+      "first-release-date": "2014-06-18",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person"
+          },
+          "name": "Young Thug",
+          "joinphrase": " feat. "
+        },
+        {
+          "artist": {
+            "country": "US",
+            "name": "Yung L.A.",
+            "disambiguation": "",
+            "type": "Person",
+            "sort-name": "Yung L.A.",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "4cebcf7e-2bca-4793-8c7b-499d8f58cb9c"
+          },
+          "joinphrase": "",
+          "name": "Yung LA"
+        }
+      ],
+      "id": "e41146d5-e9c5-4e8f-8efa-dfb643f73221",
+      "disambiguation": "",
+      "video": false,
+      "length": 206640,
+      "title": "Wait Your Turn"
+    },
+    {
+      "length": null,
+      "video": false,
+      "disambiguation": "",
+      "title": "UY SCUTI",
+      "first-release-date": "2026-04-17",
+      "id": "e5f1e49b-b2bf-424d-a5bb-920d2b790676",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": null,
+            "sort-name": "Tezzus",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "1753124e-e4be-4dba-9741-5e50e4dc351f",
+            "name": "Tezzus",
+            "disambiguation": ""
+          },
+          "joinphrase": " feat. ",
+          "name": "Tezzus"
+        },
+        {
+          "name": "Young Thug",
+          "joinphrase": "",
+          "artist": {
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          }
+        }
+      ]
+    },
+    {
+      "disambiguation": "",
+      "length": 276758,
+      "video": false,
+      "title": "Want Me Dead (Chopped Not Slopped)",
+      "first-release-date": "2023",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "name": "Young Thug",
+            "disambiguation": "US rapper"
+          },
+          "name": "Young Thug",
+          "joinphrase": " feat. "
+        },
+        {
+          "joinphrase": "",
+          "name": "21 Savage",
+          "artist": {
+            "sort-name": "21 Savage",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+            "disambiguation": "",
+            "name": "21 Savage",
+            "country": "US"
+          }
+        }
+      ],
+      "id": "e9bb98e2-943b-4a9f-aad4-a6d84254617b"
+    },
+    {
+      "title": "We Ready [Prod. By Chophouze]",
+      "length": 209832,
+      "video": false,
+      "disambiguation": "",
+      "id": "ea9d3926-43fe-482c-8817-5029215f03a2",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "876eaf5b-e416-44a2-824e-52ec90580fdc",
+            "type": "Person",
+            "sort-name": "Young Scooter",
+            "name": "Young Scooter",
+            "disambiguation": "US rapper Kenneth Bailey"
+          },
+          "name": "Young Scooter",
+          "joinphrase": " feat. "
+        },
+        {
+          "artist": {
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "first-release-date": "2015-11-03"
+    },
+    {
+      "title": "Warrior",
+      "disambiguation": "",
+      "video": false,
+      "length": 208000,
+      "artist-credit": [
+        {
+          "name": "Rich Homie Quan",
+          "joinphrase": ", ",
+          "artist": {
+            "country": "US",
+            "disambiguation": "",
+            "name": "Rich Homie Quan",
+            "sort-name": "Rich Homie Quan",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "d9547d08-4c2e-47fc-9451-b8e3f889716e"
+          }
+        },
+        {
+          "artist": {
+            "country": "US",
+            "disambiguation": "rapper Bryan Williams, aka Baby",
+            "name": "Birdman",
+            "sort-name": "Birdman",
+            "type": "Person",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "dcf5807c-ef1f-4291-b452-6824080ecac4"
+          },
+          "joinphrase": " & ",
+          "name": "Birdman"
+        },
+        {
+          "artist": {
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "name": "Young Thug",
+            "disambiguation": "US rapper",
+            "country": "US"
+          },
+          "joinphrase": "",
+          "name": "Young Thug"
+        }
+      ],
+      "id": "f32b5fa9-bf36-419f-ba52-92afd716cec8",
+      "first-release-date": "2015-02-23"
+    },
+    {
+      "disambiguation": "",
+      "video": false,
+      "length": 203000,
+      "title": "Want Some More",
+      "first-release-date": "2014-01-13",
+      "artist-credit": [
+        {
+          "artist": {
+            "country": "US",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "sort-name": "Young Thug",
+            "type": "Person",
+            "disambiguation": "US rapper",
+            "name": "Young Thug"
+          },
+          "name": "Young Thug",
+          "joinphrase": ""
+        }
+      ],
+      "id": "f4104a39-10d9-4c65-853c-4c7925165e4f"
+    },
+    {
+      "first-release-date": "2019-11-08",
+      "id": "ff1eb5cf-6333-4cc4-ba0b-7aab382ddfb5",
+      "artist-credit": [
+        {
+          "name": "Jacquees",
+          "joinphrase": " feat. ",
+          "artist": {
+            "country": "US",
+            "id": "1def2cdc-a6ec-4972-8614-204e13301650",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "type": "Person",
+            "sort-name": "Jacquees",
+            "disambiguation": "",
+            "name": "Jacquees"
+          }
+        },
+        {
+          "joinphrase": " & ",
+          "name": "Young Thug",
+          "artist": {
+            "disambiguation": "US rapper",
+            "name": "Young Thug",
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "800760de-bdf8-43a2-8fe0-44a2401a5515",
+            "type": "Person",
+            "sort-name": "Young Thug",
+            "country": "US"
+          }
+        },
+        {
+          "name": "Gunna",
+          "joinphrase": "",
+          "artist": {
+            "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+            "id": "100b8734-f4f0-4536-9960-47f7c59d1b4c",
+            "sort-name": "Gunna",
+            "type": "Person",
+            "name": "Gunna",
+            "disambiguation": "US rapper",
+            "country": "US"
+          }
+        }
+      ],
+      "video": false,
+      "length": 163480,
+      "disambiguation": "clean",
+      "title": "Verify"
+    }
+  ],
+  "recording-count": 1990
+}

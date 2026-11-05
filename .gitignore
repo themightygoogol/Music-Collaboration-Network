@@ -2,7 +2,6 @@
 __pycache__/
 .DS_Store
 
-data/raw/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
