@@ -1,26 +1,26 @@
 source("analysis/generate-graph.R")
 
 
-if (is_connected(g)) {
+if (is_connected(graph)) {
   cat("The graph is connected.\n")
 } else {
   cat("The graph is NOT connected. Number of connected components:",
-      components(g)$no, "\n")
+      components(graph)$no, "\n")
 }
 
-deg <- degree(g)
+degrees <- degree(graph)
 cat("\nDegree sequence:\n")
-print(sort(deg, decreasing = TRUE))
+print(sort(degrees, decreasing = TRUE))
 
 hist(
-    deg,
-    breaks = seq(-0.5, max(deg) + 0.5, by = 1),
+    degrees,
+    breaks = seq(-0.5, max(degrees) + 0.5, by = 1),
     main = "Degree Distribution",
     xlab = "Degree",
     ylab = "Number of nodes",
     col = "steelblue"
 )
 
-cat("\nAverage degree:", mean(deg), "\n")
+cat("\nAverage degree:", mean(degrees), "\n")
 
-cat("Density:", edge_density(g), "\n")
+cat("Density:", edge_density(graph), "\n")
