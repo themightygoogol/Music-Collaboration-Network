@@ -5,8 +5,8 @@
 # Works from tables already extracted by extract_tables.sh; it never reads the database dump.
 # Needs only bash, awk, sort, grep, sed and coreutils. No R, no DuckDB, nothing to compile.
 #
-#   ./top-artists-songs.sh --artists=data/raw/top-artists.csv \
-#       --tables=data/raw/tables --out=data/top-artists-songs.csv
+#   ./find-top-artists-songs.sh --artists=data/raw/top-artists.csv \
+#       --tables=data/raw/tables --out=data/find-top-artists-songs.csv
 #
 #   --artists      Single-column CSV with one artist name per line. Names containing commas
 #                  or quotes may be quoted the CSV way ("Tyler, The Creator"). A first line
@@ -18,7 +18,7 @@
 #                  If it exists, only lines not already in it are appended.
 #   --min-artists  Keep only songs whose credit lists at least this many different artists
 #                  from your file (default: 2).
-#   --work         Folder for temporary files (default: data/temporary/top-artists-songs).
+#   --work         Folder for temporary files (default: data/temporary/find-top-artists-songs).
 #   --overwrite    Replace the output file instead of appending to it.
 #
 # Notes: names are matched case-insensitively for ASCII letters only. A name is used only
@@ -36,7 +36,7 @@ usage() {
   die "Usage: $0 --artists=<artists file> --tables=<folder> --out=<output file> [--min-artists=N] [--work=<folder>] [--overwrite]"
 }
 
-artists="" out="" tables_dir="" work="data/temporary/top-artists-songs" overwrite=0 min_artists=2
+artists="" out="" tables_dir="" work="data/temporary/find-top-artists-songs" overwrite=0 min_artists=2
 for a in "$@"; do
   case "$a" in
     --tables=*) tables_dir="${a#*=}" ;;
