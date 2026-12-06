@@ -35,14 +35,14 @@ get_headers <- function(tbl) {
   tolower(trimws(html_text2(hdr)))
 }
 
-wanted <- c("artist", "streams", "daily", "as lead", "solo", "as feature")
+wanted <- c("artist", "streams")
 matching <- which(vapply(tables, function(tbl) {
   all(wanted %in% get_headers(tbl))
 }, logical(1)))
 
 if (length(matching) != 1) {
   stop("Expected exactly one artist ranking table; found ", length(matching),
-       ". Kworb may have changed its HTML structure.")gi
+       ". Kworb may have changed its HTML structure.")
 }
 
 tbl <- tables[[matching]]
@@ -67,10 +67,6 @@ records <- lapply(rows, function(tr) {
   artist_url <- if (is.na(href) || !nzchar(href)) NA_character_ else xml2::url_absolute(href, url)
   c(artist_name = cells[["artist"]],
     streams_millions = cells[["streams"]],
-    daily_millions = cells[["daily"]],
-    as_lead_millions = cells[["as lead"]],
-    solo_millions = cells[["solo"]],
-    as_feature_millions = cells[["as feature"]],
     kworb_artist_url = artist_url)
 })
 records <- Filter(Negate(is.null), records)
@@ -79,10 +75,8 @@ if (length(records) < 100) {
 }
 
 artists <- as.data.frame(do.call(rbind, records), stringsAsFactors = FALSE)
-for (field in c("streams_millions", "daily_millions", "as_lead_millions",
-                "solo_millions", "as_feature_millions")) {
-  artists[[field]] <- parse_number(artists[[field]])
-}
+
+artists$streams_millions <- parse_number(artists$streams_millions)
 
 if (anyNA(artists$streams_millions) ||
     any(!nzchar(artists$artist_name)) ||
@@ -91,16 +85,15 @@ if (anyNA(artists$streams_millions) ||
 }
 
 # The intended ranking is by total cumulative streams, not daily streams.
-artists <- artists[order(-artists$streams_millions), , drop = FALSE]
+artists <- artists[
+  order(-artists$streams_millions),
+  ,
+  drop = FALSE
+]
 artists <- head(artists, 100)
-artists$rank <- seq_len(nrow(artists))
-artists$scraped_at_utc <- retrieved_at
-artists$source_url <- url
 
-artists <- artists[, c("rank", "artist_name", "streams_millions",
-                       "daily_millions", "as_lead_millions", "solo_millions",
-                       "as_feature_millions", "kworb_artist_url",
-                       "scraped_at_utc", "source_url")]
+artists <- artists[, c("artist_name", "streams_millions")]
+names(artists) <- c("artist", "streams_millions")
 
 # Save both latest file (for downstream scripts) and immutable dated snapshot.
 dir.create(dirname(output_path), recursive = TRUE, showWarnings = FALSE)
@@ -114,4 +107,4 @@ write.csv(artists, snapshot_path, row.names = FALSE, na = "")
 cat("Saved", nrow(artists), "artists to", output_path, "\n")
 cat("Historical snapshot:", snapshot_path, "\n")
 cat("Collected UTC:", retrieved_at, "\n")
-print(head(artists[, c("rank", "artist_name", "streams_millions")], 10), row.names = FALSE)
+print(head(artists, 10), row.names = FALSE)
