@@ -1,0 +1,32 @@
+library(igraph)
+
+
+NODES_FILEPATH <- "data/graph/nodes.csv"
+EDGES_FILEPATH <- "data/graph/edges.csv"
+
+SEED <- 1234
+
+
+nodes <- read.csv(NODES_FILEPATH, stringsAsFactors = FALSE)
+edges <- read.csv(EDGES_FILEPATH, stringsAsFactors = FALSE)
+
+g <- graph_from_data_frame(
+  d = edges,
+  directed = FALSE,
+  vertices = nodes
+)
+
+set.seed(SEED)
+
+# Remove magic number usage.
+plot(
+    g,
+    vertex.size = 3,
+    vertex.color = "steelblue",
+    vertex.frame.color = NA,
+    vertex.label.cex = 0.6,
+    vertex.label.dist = 0.5,
+    vertex.label.color = "black",
+    edge.width = 0.5,
+    edge.color = "grey70"
+)
