@@ -1,4 +1,7 @@
-source("analysis/generate-graph.R")
+GRAPH_SCRIPT <- "analysis/generate-graph.R"
+
+
+source(GRAPH_SCRIPT)
 
 
 if (is_connected(graph)) {
