@@ -6,3 +6,6 @@ __pycache__/
 *.tar.xz
 *.tar.zst
 *.sqlite
+
+data/temporary/
+data/raw/
