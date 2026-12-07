@@ -2,6 +2,8 @@
 
 source("analysis/generate-graph.R")
 
+graph <- simplify(graph, remove.multiple = TRUE, remove.loops = TRUE, edge.attr.comb = "ignore")
+
 # Identify the largest connected component
 
 component_info <- components(graph)
