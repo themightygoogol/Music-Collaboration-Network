@@ -1,6 +1,5 @@
-# Load the shared collaboration graph
-
 source("analysis/generate-graph.R")
+
 
 graph <- simplify(graph, remove.multiple = TRUE, remove.loops = TRUE, edge.attr.comb = "ignore")
 

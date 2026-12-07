@@ -1,10 +1,8 @@
 library(igraph)
 
 
-GRAPH_SCRIPT <- "analysis/generate-graph.R"
+source("analysis/generate-graph.R")
 
-
-source(GRAPH_SCRIPT)
 
 set.seed(SEED)
 louvain_communities <- cluster_louvain(graph)  # Louvain modularity maximisation (needs an undirected graph).
@@ -48,7 +46,6 @@ for (i in seq_along(walktrap_communities)) {
   cat("Cluster", i, ":", paste(walktrap_communities[[i]], collapse = ", "), "\n")
 }
 
-set.seed(SEED)
 plot(
   walktrap_communities,
   graph,

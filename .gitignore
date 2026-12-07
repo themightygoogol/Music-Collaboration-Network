@@ -13,3 +13,7 @@ data/temporary/
 
 Rplots.pdf
 .Rproj.user
+
+.quarto/
+
+*.html
