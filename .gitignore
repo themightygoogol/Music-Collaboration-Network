@@ -7,8 +7,9 @@ __pycache__/
 *.tar.zst
 *.sqlite
 
-data/temporary/
 data/raw/
+data/clean/
+data/temporary/
 
 Rplots.pdf
 .Rproj.user

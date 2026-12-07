@@ -1,41 +1,41 @@
 #!/usr/bin/env bash
-# Generate edges.csv (undirected collaboration edges between top artists) from the songs file.
+# Generate the edges file (undirected collaboration edges between top artists) from the songs file.
 #
-#   ./generate-edges.sh --songs=data/top-artists-songs.csv --nodes=data/nodes.csv --out=data/edges.csv
+# Run (from the repository root):
+#   bash scripts/transform/generate-edges.sh
 #
-#   --songs  CSV with the header "song title,credited artists"; artists are separated by "; ".
-#   --nodes  Single-column CSV of the top artists (an optional header row is skipped).
-#   --out    Output file, with the header "artist,other artist,song title". Overwritten.
+# The script takes no arguments. The shared paths are set in scripts/configuration.sh:
 #
-# For each song, the credited artists that are in nodes.csv are paired up: one line per pair of
-# top artists on that song (3 top artists on a song give 3 edges; artists not in nodes.csv
+#   TOP_ARTISTS_SONGS_FILE  Input: CSV with the header "song title,credited artists"; artists are
+#                           separated by "; ".
+#   TOP_ARTISTS_FILE        Input: CSV of the top artists, with the name in the FIRST column (further
+#                           columns such as streams_millions are ignored; an optional header row is
+#                           skipped). These are the nodes.
+#   EDGES_FILE              Output, with the header "artist,other artist,song title". Overwritten.
+#
+# For each song, the credited artists that are in the nodes file are paired up: one line per pair of
+# top artists on that song (3 top artists on a song give 3 edges; artists not in the nodes file
 # create no edges). Each pair appears once per song, since the edges are undirected. Names are
 # compared case-insensitively for ASCII letters only, and the artist names written to the
-# output are spelled as in nodes.csv so the two files line up.
+# output are spelled as in the nodes file so the two files line up.
 
 set -euo pipefail
 export LC_ALL=C
-AWK="${AWK:-awk}"
+
+source "scripts/configuration.sh"
+
+AWK="awk"  # Change to gawk if your awk is too old
 
 die() { printf 'Error: %s\n' "$*" >&2; exit 1; }
-usage() { die "Usage: $0 --songs=<songs csv> --nodes=<nodes csv> --out=<edges csv>"; }
 
-songs="" nodes="" out=""
-for a in "$@"; do
-  case "$a" in
-    --songs=*) songs="${a#*=}" ;;
-    --nodes=*) nodes="${a#*=}" ;;
-    --out=*) out="${a#*=}" ;;
-    *) printf 'Unknown option: %s\n' "$a" >&2; usage ;;
-  esac
-done
-[[ -n $songs && -n $nodes && -n $out ]] || usage
-[[ -f $songs ]] || die "Songs file not found: $songs"
-[[ -f $nodes ]] || die "Nodes file not found: $nodes"
-[[ ! $out -ef $songs && ! $out -ef $nodes ]] || die "The output file must differ from the input files."
-mkdir -p "$(dirname "$out")"
+(( $# == 0 )) || die "This script takes no arguments. Edit the constants at the top of the file instead."
 
-$AWK -v nodes="$nodes" -v out="$out" '
+[[ -f $TOP_ARTISTS_SONGS_FILE ]] || die "Songs file not found: $TOP_ARTISTS_SONGS_FILE. Run find-top-artists-songs.sh first."
+[[ -f $TOP_ARTISTS_FILE ]] || die "Nodes file not found: $TOP_ARTISTS_FILE. Run fetch-top-artists.sh first."
+[[ ! $EDGES_FILE -ef $TOP_ARTISTS_SONGS_FILE && ! $EDGES_FILE -ef $TOP_ARTISTS_FILE ]] || die "The output file must differ from the input files."
+mkdir -p "$(dirname "$EDGES_FILE")"
+
+$AWK -v nodes="$TOP_ARTISTS_FILE" -v out="$EDGES_FILE" '
 # Lower case, curly apostrophe -> straight, so names compare reliably
 function norm(s) { s = tolower(s); gsub("\342\200\231", "\047", s); return s }
 # Split one CSV line into f[1..n], handling "quoted, fields" and "" escapes
@@ -65,9 +65,10 @@ BEGIN {
     sub(/\r$/, "", line)
     if (nl == 1) sub(/^\357\273\277/, "", line)
     gsub(/^[ \t]+|[ \t]+$/, "", line)
-    if (nl == 1 && tolower(line) ~ /^"?(artists?|names?|artist[ _]?names?)"?$/) continue
     if (line == "") continue
     parse(line, f)
+    # Header row: only the first column matters, so "artist,streams_millions" counts as a header
+    if (nl == 1 && tolower(f[1]) ~ /^(artists?|names?|artist[ _]?names?)$/) continue
     key = norm(f[1])
     if (!(key in node)) { node[key] = f[1]; order[++nn] = key }
   }
@@ -112,4 +113,4 @@ END {
     for (i = 1; i <= nunseen && i <= 25; i++) print "  " unseen[i] > "/dev/stderr"
     if (nunseen > 25) printf "  ... and %d more\n", nunseen - 25 > "/dev/stderr"
   }
-}' "$songs"
+}' "$TOP_ARTISTS_SONGS_FILE"
