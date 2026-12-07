@@ -5,7 +5,7 @@
 # Run (from the repository root):
 #   bash scripts/transform/extract-tables.sh
 #
-# The script takes no arguments. The dump is read from DATABASE_DUMP_FILE and the tables
+# The script takes no arguments. The dump is read from DB_DUMP_FILE and the tables
 # (REQUIRED_TABLES) end up in TABLES_DIRECTORY/<table>; both are set in scripts/configuration.sh.
 # Nothing is downloaded by this script. Tables that are already present are skipped, and if all
 # of them are present the dump is not read at all.
@@ -16,14 +16,14 @@ set -euo pipefail
 
 source "scripts/configuration.sh"
 
-EXTRACT_DIR="$TEMPORARY_DIRECTORY/.extracting"  # Scratch folder, removed when the script finishes
+EXTRACT_DIR="$TEMP_DATA_DIR/.extracting"  # Scratch folder, removed when the script finishes
 
 say() { printf '%s\n' "$*" >&2; }
 die() { say "Error: $*"; exit 1; }
 
 (( $# == 0 )) || die "This script takes no arguments. Edit the constants at the top of the file instead."
 
-[[ -f $DATABASE_DUMP_FILE ]] || die "Dump file not found: $DATABASE_DUMP_FILE. Run fetch-database-dump.sh first."
+[[ -f $DB_DUMP_FILE ]] || die "Dump file not found: $DB_DUMP_FILE. Run fetch-database-dump.sh first."
 
 mkdir -p "$TABLES_DIRECTORY"
 
@@ -41,9 +41,9 @@ mkdir -p "$EXTRACT_DIR"
 members=(); for t in "${missing[@]}"; do members+=("mbdump/$t"); done
 say "Extracting ${missing[*]} from the dump (slow: often 30+ minutes)"
 if command -v lbzip2 > /dev/null 2>&1; then
-  tar -I lbzip2 -xf "$DATABASE_DUMP_FILE" -C "$EXTRACT_DIR" "${members[@]}" || die "Extraction failed. Check disk space and the dump file."
+  tar -I lbzip2 -xf "$DB_DUMP_FILE" -C "$EXTRACT_DIR" "${members[@]}" || die "Extraction failed. Check disk space and the dump file."
 else
-  tar -xf "$DATABASE_DUMP_FILE" -C "$EXTRACT_DIR" "${members[@]}" || die "Extraction failed. Check disk space and the dump file."
+  tar -xf "$DB_DUMP_FILE" -C "$EXTRACT_DIR" "${members[@]}" || die "Extraction failed. Check disk space and the dump file."
 fi
 for t in "${missing[@]}"; do
   [[ -s $EXTRACT_DIR/mbdump/$t ]] || die "Table $t missing or empty after extraction."

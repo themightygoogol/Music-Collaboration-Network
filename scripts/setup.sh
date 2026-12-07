@@ -2,7 +2,7 @@
 # Run the scripts below one after another. Stops at the first one that fails.
 #
 # Run (from the repository root):
-#   bash scripts/run-all.sh
+#   bash scripts/setup.sh
 #
 # Edit SCRIPTS to add, remove or reorder steps. Paths are relative to the repository root.
 
