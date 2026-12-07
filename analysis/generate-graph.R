@@ -1,8 +1,8 @@
 library(igraph)
 
 
-NODES_FILEPATH <- "data/graph/nodes.csv"
-EDGES_FILEPATH <- "data/graph/edges.csv"
+NODES_FILEPATH <- "data/graph/artists.csv"
+EDGES_FILEPATH <- "data/graph/collaborations.csv"
 
 SEED <- 1234
 
