@@ -1,0 +1,328 @@
+---
+title: "Music Collaboration Network Analysis"
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+# Network
+
+```{r}
+library(igraph)
+library(knitr)
+
+
+NODES_FILE <- "data/graph/artists.csv"
+EDGES_FILE <- "data/graph/collaborations.csv"
+
+SEED <- 1234
+
+
+nodes <- read.csv(NODES_FILE, stringsAsFactors = FALSE)
+edges <- read.csv(EDGES_FILE, stringsAsFactors = FALSE)
+
+graph <- graph_from_data_frame(
+  edges,
+  directed = FALSE,
+  vertices = nodes
+)
+
+# Two-column table of labelled values
+kv <- function(...) {
+  x <- list(...)
+  kable(data.frame(metric = names(x), value = sapply(x, format, digits = 4), row.names = NULL))
+}
+
+set.seed(SEED)  # Used by every chunk below that does something random.
+plot(
+  graph,
+  vertex.size = 3,
+  vertex.color = "steelblue",
+  vertex.frame.color = NA,
+  vertex.label.cex = 0.6,
+  vertex.label.dist = 0.5,
+  vertex.label.color = "black",
+  edge.width = 0.5,
+  edge.color = "grey70"
+)
+
+kv(artists = vcount(graph), collaborations = ecount(graph))
+```
+
+# Degrees
+
+```{r}
+degrees <- degree(graph)
+
+hist(
+  degrees,
+  breaks = seq(-0.5, max(degrees) + 0.5),
+  col = "steelblue",
+  main = "Degree distribution",
+  xlab = "Degree",
+  ylab = "Number of artists"
+)
+
+kv(connected = is_connected(graph),
+   components = components(graph)$no,
+   average_degree = mean(degrees),
+   maximum_degree = max(degrees),
+   density = edge_density(graph))
+
+sort(degrees, decreasing = TRUE)
+```
+
+## Centralities
+
+```{r}
+# One edge per artist pair and no loops, from here on
+g <- simplify(graph, edge.attr.comb = "ignore")
+
+# Largest connected component of a graph
+giant <- function(x) {
+  comp <- components(x)
+  induced_subgraph(x, which(comp$membership == which.max(comp$csize)))
+}
+core <- giant(g)
+
+A <- as_adjacency_matrix(g, sparse = FALSE)
+n <- vcount(g)
+eig <- eigen_centrality(g)
+katz_alpha <- 0.5 / eig$value  # below the convergence limit of 1 / spectral radius
+closeness_core <- closeness(core, normalized = TRUE)  # only defined within one component
+
+centralities <- data.frame(
+  artist      = V(g)$name,
+  betweenness = betweenness(g, normalized = TRUE),
+  closeness   = closeness_core[match(V(g)$name, V(core)$name)],
+  eigenvector = eig$vector,
+  katz        = as.numeric(solve(diag(n) - katz_alpha * A, rep(1, n))),
+  pagerank    = page_rank(g, damping = 0.85)$vector,
+  row.names   = NULL
+)
+metrics <- names(centralities)[-1]
+
+kv(artists = vcount(g),
+   unique_collaboration_pairs = ecount(g),
+   artists_in_largest_component = vcount(core),
+   isolated_artists = sum(degree(g) == 0),
+   katz_alpha = katz_alpha,
+   katz_beta = 1,
+   pagerank_damping = 0.85)
+
+kable(t(sapply(centralities[metrics], function(x) {
+  c(artists_included = sum(!is.na(x)), maximum = max(x, na.rm = TRUE), mean = mean(x, na.rm = TRUE))
+})), digits = 4, caption = "Summary of each centrality")
+
+kable(sapply(metrics, function(m) {
+  head(centralities$artist[order(-centralities[[m]], centralities$artist)], 10)
+}), caption = "Top 10 artists by each centrality")
+```
+
+## Clustering
+
+```{r}
+local_clustering <- transitivity(g, type = "local", isolates = "zero")
+clustering <- data.frame(artist = V(g)$name, degree = degree(g), clustering = local_clustering)
+
+kv(global_clustering = transitivity(g, type = "global"),
+   mean_local_clustering = mean(local_clustering),
+   mean_local_clustering_degree_2_plus = mean(local_clustering[degree(g) >= 2]),
+   maximum_local_clustering = max(local_clustering))
+
+kable(head(clustering[order(-clustering$clustering), ], 10), digits = 3, row.names = FALSE,
+      caption = "Top 10 artists by local clustering")
+```
+
+## Communities
+
+```{r}
+#| fig-width: 12
+#| fig-height: 6
+
+set.seed(SEED)
+methods <- list(Louvain = cluster_louvain(graph), Walktrap = cluster_walktrap(graph))
+node_layout <- layout_with_fr(graph)
+
+# Cluster sizes and members, largest first
+cluster_table <- function(x) {
+  members <- communities(x)
+  tab <- data.frame(size = lengths(members), members = sapply(members, paste, collapse = ", "))
+  tab[order(-tab$size), ]
+}
+
+par(mfrow = c(1, 2))
+for (m in names(methods)) {
+  plot(methods[[m]], graph, layout = node_layout, vertex.size = 3, vertex.label = NA,
+       edge.width = 0.5, edge.color = "grey70", main = m)
+}
+par(mfrow = c(1, 1))
+
+kable(data.frame(method = names(methods), clusters = sapply(methods, length),
+                 modularity = sapply(methods, modularity)),
+      digits = 3, row.names = FALSE)
+kable(cluster_table(methods$Louvain), row.names = FALSE, caption = "Louvain clusters")
+kable(cluster_table(methods$Walktrap), row.names = FALSE, caption = "Walktrap clusters")
+```
+
+## Random baseline
+
+```{r}
+N_SIMULATIONS <- 200
+
+clustering_stats <- function(x) {
+  local <- transitivity(x, type = "local", isolates = "zero")
+  c(global = transitivity(x, type = "global"),
+    mean_local = mean(local),
+    mean_local_degree_2_plus = mean(local[degree(x) >= 2]))
+}
+
+set.seed(SEED)
+actual <- clustering_stats(g)
+random <- t(replicate(N_SIMULATIONS, {
+  clustering_stats(rewire(g, with = keeping_degseq(loops = FALSE, niter = ecount(g) * 10)))
+}))
+
+hist(random[, "global"], breaks = 20, col = "lightgrey",
+     xlim = range(random[, "global"], actual["global"]),
+     main = "Clustering: actual vs randomised networks",
+     xlab = "Global clustering coefficient", ylab = "Number of randomised networks")
+abline(v = actual["global"], col = "red", lwd = 2)
+abline(v = mean(random[, "global"]), col = "steelblue", lwd = 2, lty = 2)
+legend("topright", legend = c("Actual network", "Random mean"),
+       col = c("red", "steelblue"), lty = c(1, 2), lwd = 2)
+
+kable(data.frame(actual = actual, random_mean = colMeans(random),
+                 random_sd = apply(random, 2, sd)), digits = 4)
+
+kv(simulations = N_SIMULATIONS,
+   upper_tail_p_value = (sum(random[, "global"] >= actual["global"]) + 1) / (N_SIMULATIONS + 1))
+```
+
+## Degree assortativity
+
+```{r}
+assort <- assortativity_degree(g, directed = FALSE)
+
+# Count collaborations between each pair of degrees (both directions, so the matrix is symmetric)
+d <- degree(g)
+e <- ends(g, E(g), names = FALSE)
+levels_d <- 0:max(d)
+mixing <- unclass(table(factor(c(d[e[, 1]], d[e[, 2]]), levels = levels_d),
+                        factor(c(d[e[, 2]], d[e[, 1]]), levels = levels_d)))
+
+image(levels_d, levels_d, mixing, col = hcl.colors(100, "Blues", rev = TRUE), asp = 1,
+      xlab = "Degree of artist 1", ylab = "Degree of artist 2",
+      main = "Degree mixing heatmap")
+abline(0, 1, lty = 2, col = "grey40")
+
+kv(assortativity = assort,
+   interpretation = if (abs(assort) < 0.05) "little to no assortativity" else
+     if (assort > 0) "assortative" else "disassortative",
+   largest_heatmap_cell = max(mixing))
+```
+
+## Edge betweenness
+
+```{r}
+#| fig-width: 12
+#| fig-height: 9
+
+pairs <- ends(g, E(g))
+scores <- edge_betweenness(g, directed = FALSE)
+top_edges <- order(scores, decreasing = TRUE)[1:10]
+top <- data.frame(artist_1 = pairs[top_edges, 1], artist_2 = pairs[top_edges, 2],
+                  betweenness = scores[top_edges])
+
+kable(top, digits = 2, row.names = FALSE, caption = "Top 10 collaborations by edge betweenness")
+
+# Plot without isolated artists (removing them keeps the edge order)
+g_plot <- delete_vertices(g, V(g)[degree(g) == 0])
+stopifnot(ecount(g_plot) == ecount(g))
+
+colours <- hcl.colors(10, "Dark 3")
+edge_colour <- rep("grey90", ecount(g_plot)); edge_colour[top_edges] <- colours
+edge_width <- rep(0.4, ecount(g_plot)); edge_width[top_edges] <- 3
+highlighted <- unique(as.vector(pairs[top_edges, ]))
+
+set.seed(SEED)
+plot(g_plot, layout = layout_with_fr(g_plot), vertex.size = 5, vertex.label = NA,
+     vertex.color = ifelse(V(g_plot)$name %in% highlighted, "steelblue", "grey75"),
+     vertex.frame.color = NA, edge.color = edge_colour, edge.width = edge_width)
+legend("bottomleft", legend = paste(1:10, top$artist_1, "-", top$artist_2),
+       col = colours, lwd = 3, cex = 0.7, bty = "n")
+
+# Is the top edge a bridge, and what happens when it is removed?
+without <- delete_edges(g, top_edges[1])
+
+kv(maximum_edge_betweenness = max(scores),
+   mean_edge_betweenness = mean(scores),
+   top_edge_is_bridge = top_edges[1] %in% as.integer(bridges(g)),
+   components_before_removal = components(g)$no,
+   components_after_removal = components(without)$no,
+   largest_components_after_removal = paste(head(sort(components(without)$csize, decreasing = TRUE), 5), collapse = ", "))
+```
+
+## Structural equivalence
+
+```{r}
+# Each artist with at least one collaborator is described by the set of artists they work with
+A_all <- as_adjacency_matrix(g, sparse = FALSE)
+active <- degree(g) > 0
+profiles <- A_all[active, ]
+k <- rowSums(profiles)
+shared <- tcrossprod(profiles)  # shared collaborators for every pair
+
+cosine <- shared / sqrt(outer(k, k))
+jaccard <- shared / (outer(k, k, "+") - shared)
+
+idx <- which(upper.tri(shared), arr.ind = TRUE)  # each pair once
+similarity <- data.frame(
+  artist_1 = rownames(shared)[idx[, 1]],
+  artist_2 = rownames(shared)[idx[, 2]],
+  shared   = shared[idx],
+  recorded = A_all[active, active][idx] > 0,
+  cosine   = cosine[idx],
+  jaccard  = jaccard[idx]
+)
+
+top_pairs <- function(df, by) head(df[order(-df[[by]], -df$shared), ], 10)
+no_link <- similarity[!similarity$recorded & similarity$shared > 0, ]
+
+kv(artists_included = sum(active),
+   isolated_artists_excluded = sum(!active),
+   artist_pairs = nrow(similarity),
+   maximum_cosine = max(similarity$cosine),
+   mean_cosine = mean(similarity$cosine),
+   maximum_jaccard = max(similarity$jaccard),
+   mean_jaccard = mean(similarity$jaccard))
+
+kable(aggregate(cbind(cosine, jaccard) ~ recorded, similarity, mean), digits = 3,
+      caption = "Mean similarity by recorded collaboration")
+kable(top_pairs(similarity, "cosine"), digits = 3, row.names = FALSE,
+      caption = "Top 10 pairs by cosine similarity")
+kable(top_pairs(similarity, "jaccard"), digits = 3, row.names = FALSE,
+      caption = "Top 10 pairs by Jaccard similarity")
+kable(top_pairs(no_link, "jaccard"), digits = 3, row.names = FALSE,
+      caption = "Top 10 pairs by Jaccard similarity without a recorded collaboration")
+```
+
+## Graph Laplacian
+
+```{r}
+laplacian_eigenvalues <- function(x) {
+  sort(eigen(laplacian_matrix(x, sparse = FALSE), symmetric = TRUE, only.values = TRUE)$values)
+}
+lambda <- laplacian_eigenvalues(g)
+lambda_core <- laplacian_eigenvalues(core)
+
+plot(lambda, type = "b", pch = 16, cex = 0.5, col = "steelblue",
+     main = "Graph Laplacian eigenvalues", xlab = "Eigenvalue index", ylab = "Eigenvalue")
+
+kv(connected_components = components(g)$no,
+   zero_eigenvalues = sum(abs(lambda) < 1e-8),
+   algebraic_connectivity = lambda[2],
+   largest_component_size = vcount(core),
+   largest_component_algebraic_connectivity = lambda_core[2])
+```

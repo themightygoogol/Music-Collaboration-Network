@@ -4,8 +4,6 @@ library(igraph)
 NODES_FILEPATH <- "data/graph/artists.csv"
 EDGES_FILEPATH <- "data/graph/collaborations.csv"
 
-SEED <- 1234
-
 
 nodes <- read.csv(NODES_FILEPATH, stringsAsFactors = FALSE)
 edges <- read.csv(EDGES_FILEPATH, stringsAsFactors = FALSE)
@@ -16,9 +14,6 @@ graph <- graph_from_data_frame(
   vertices = nodes
 )
 
-set.seed(SEED)
-
-# Remove magic number usage.
 plot(
     graph,
     vertex.size = 3,

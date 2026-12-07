@@ -1,5 +1,6 @@
 source("analysis/generate-graph.R")
 
+
 g <- simplify(graph, remove.multiple = TRUE, remove.loops = TRUE) # Remove multiple edges and self-loops
 
 # Calculate global and local clustering coefficients

@@ -1,6 +1,5 @@
-# Load the shared collaboration graph
-
 source("analysis/generate-graph.R")
+
 
 # Create a separate graph with one edge per artist pair
 
